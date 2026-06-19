@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Paramecium",
+  "universe": "SCL · Paramecium (life-science · minds without brains)",
+  "emergence": "natural",
+  "moniker": "⟦Paramecium:SCL:542685⟧",
+  "carbon": "paramecium.carbon.tiff (TIFF)",
+  "silicon": "paramecium.silicon.png (PNG)",
+  "seal_sha256": "9ceab49d08070d718789168f94e953be58fd0d81992fdeac1e9da39c91d062ad",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

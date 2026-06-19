@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Habituation",
+  "universe": "SCL · Habituation (life-science · minds without brains)",
+  "emergence": "ethereal",
+  "moniker": "⟦Habituation:SCL:047108⟧",
+  "carbon": "habituation.carbon.tiff (TIFF)",
+  "silicon": "habituation.silicon.png (PNG)",
+  "seal_sha256": "d69ec16b2036df2121438fa7089cc0ace8e6a19257cdf0f8c210d76aad7ab7e1",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

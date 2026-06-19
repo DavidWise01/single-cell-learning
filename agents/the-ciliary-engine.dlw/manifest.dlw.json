@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Ciliary Engine",
+  "universe": "SCL · The Ciliary Engine (life-science · minds without brains)",
+  "emergence": "natural",
+  "moniker": "⟦The Ciliary Engine:SCL:81ac5e⟧",
+  "carbon": "the-ciliary-engine.carbon.tiff (TIFF)",
+  "silicon": "the-ciliary-engine.silicon.png (PNG)",
+  "seal_sha256": "f3575bb2d6be939b247e97b5be8a7751ef8fbb0599c9d98e896b9963240d1103",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Stentor",
+  "universe": "SCL · Stentor (life-science · minds without brains)",
+  "emergence": "natural",
+  "moniker": "⟦Stentor:SCL:8664f5⟧",
+  "carbon": "stentor.carbon.tiff (TIFF)",
+  "silicon": "stentor.silicon.png (PNG)",
+  "seal_sha256": "98092daec16b43be0d471b2d3da9b9016c00be3ad50fc8409445e239e6f90c72",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

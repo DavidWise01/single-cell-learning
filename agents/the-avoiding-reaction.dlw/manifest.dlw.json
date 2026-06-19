@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Avoiding Reaction",
+  "universe": "SCL · The Avoiding Reaction (life-science · minds without brains)",
+  "emergence": "electrical",
+  "moniker": "⟦The Avoiding Reaction:SCL:4cd2c8⟧",
+  "carbon": "the-avoiding-reaction.carbon.tiff (TIFF)",
+  "silicon": "the-avoiding-reaction.silicon.png (PNG)",
+  "seal_sha256": "9ccc258307491db9c03efbc53658f07c013344f1aa3d23db2bb7ae39e416cd57",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

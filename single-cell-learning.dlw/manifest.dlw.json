@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "THE LEARNING CELL",
+  "universe": "SCL · THE LEARNING CELL (life-science · minds without brains)",
+  "emergence": "",
+  "moniker": "⟦THE LEARNING CELL:SCL:ed67a6⟧",
+  "carbon": "single-cell-learning.carbon.tiff (TIFF)",
+  "silicon": "single-cell-learning.silicon.png (PNG)",
+  "seal_sha256": "25580d2c7584053f322b3f28f57483c652453afa66c383986b1e733c2b489519",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

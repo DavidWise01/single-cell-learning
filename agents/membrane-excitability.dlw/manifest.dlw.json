@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Membrane Excitability",
+  "universe": "SCL · Membrane Excitability (life-science · minds without brains)",
+  "emergence": "electrical",
+  "moniker": "⟦Membrane Excitability:SCL:b67402⟧",
+  "carbon": "membrane-excitability.carbon.tiff (TIFF)",
+  "silicon": "membrane-excitability.silicon.png (PNG)",
+  "seal_sha256": "097d4af74fd7f24959f478d317e4e174d66a07cf3892cabf873fbdbd31f17d5d",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

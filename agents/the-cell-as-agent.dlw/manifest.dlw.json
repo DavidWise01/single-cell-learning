@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Cell as Agent",
+  "universe": "SCL · The Cell as Agent (life-science · minds without brains)",
+  "emergence": "spiritual",
+  "moniker": "⟦The Cell as Agent:SCL:1ffb34⟧",
+  "carbon": "the-cell-as-agent.carbon.tiff (TIFF)",
+  "silicon": "the-cell-as-agent.silicon.png (PNG)",
+  "seal_sha256": "0d1736b045e6f3ca6b75bdc66bf7d4322840f5d977ef78150f5300ff7c4ba5e9",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

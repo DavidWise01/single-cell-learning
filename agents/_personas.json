@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "paramecium",
+    "name": "Paramecium",
+    "epithet": "the ciliate that backs up · natural",
+    "emergence": "natural",
+    "moniker": "⟦Paramecium:SCL:542685⟧"
+  },
+  {
+    "slug": "stentor",
+    "name": "Stentor",
+    "epithet": "the trumpet that chooses · natural",
+    "emergence": "natural",
+    "moniker": "⟦Stentor:SCL:8664f5⟧"
+  },
+  {
+    "slug": "the-avoiding-reaction",
+    "name": "The Avoiding Reaction",
+    "epithet": "a reflex with no reflex arc · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦The Avoiding Reaction:SCL:4cd2c8⟧"
+  },
+  {
+    "slug": "the-stentor-hierarchy",
+    "name": "The Stentor Hierarchy",
+    "epithet": "escalation, in order · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Stentor Hierarchy:SCL:62b1b0⟧"
+  },
+  {
+    "slug": "habituation",
+    "name": "Habituation",
+    "epithet": "learning an alarm is false · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦Habituation:SCL:047108⟧"
+  },
+  {
+    "slug": "the-ciliary-engine",
+    "name": "The Ciliary Engine",
+    "epithet": "the body that does the moving · natural",
+    "emergence": "natural",
+    "moniker": "⟦The Ciliary Engine:SCL:81ac5e⟧"
+  },
+  {
+    "slug": "membrane-excitability",
+    "name": "Membrane Excitability",
+    "epithet": "voltage, without neurons · electrical",
+    "emergence": "electrical",
+    "moniker": "⟦Membrane Excitability:SCL:b67402⟧"
+  },
+  {
+    "slug": "h-s-jennings",
+    "name": "Herbert Spencer Jennings",
+    "epithet": "the watcher of small things, 1868–1947 · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦Herbert Spencer Jennings:SCL:9b69bf⟧"
+  },
+  {
+    "slug": "the-learning-question",
+    "name": "The Learning Question",
+    "epithet": "the contested frontier · ethereal",
+    "emergence": "ethereal",
+    "moniker": "⟦The Learning Question:SCL:d2d14d⟧"
+  },
+  {
+    "slug": "the-cell-as-agent",
+    "name": "The Cell as Agent",
+    "epithet": "the unit of behavior · spiritual",
+    "emergence": "spiritual",
+    "moniker": "⟦The Cell as Agent:SCL:1ffb34⟧"
+  }
+]

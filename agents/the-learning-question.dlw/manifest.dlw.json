@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Learning Question",
+  "universe": "SCL · The Learning Question (life-science · minds without brains)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Learning Question:SCL:d2d14d⟧",
+  "carbon": "the-learning-question.carbon.tiff (TIFF)",
+  "silicon": "the-learning-question.silicon.png (PNG)",
+  "seal_sha256": "511214fdba9c6be3af6b688b6a553b69ee96a48b4814b92339a36f5a93dc940c",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

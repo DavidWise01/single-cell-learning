@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Herbert Spencer Jennings",
+  "universe": "SCL · Herbert Spencer Jennings (life-science · minds without brains)",
+  "emergence": "spiritual",
+  "moniker": "⟦Herbert Spencer Jennings:SCL:9b69bf⟧",
+  "carbon": "h-s-jennings.carbon.tiff (TIFF)",
+  "silicon": "h-s-jennings.silicon.png (PNG)",
+  "seal_sha256": "d273cfc83a000ec4673ff8407b1c0fe364f1207bc71d086867f65223ef3ea631",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
