@@ -4,6 +4,6 @@ slug  : single-cell-learning
 seal  : 25580d2c7584053f322b3f28f57483c652453afa66c383986b1e733c2b489519
 prev  : 12665f91aaa5279648ed0d9b5fff26b49d868478bba7d21eef5ed406c32870e0
 link  : 61839bc2b0921be8851da87aa851fec22e9de3784cb46ae788c675c7257794f8
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
